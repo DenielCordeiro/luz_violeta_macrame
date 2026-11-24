@@ -1,6 +1,6 @@
 # Luz Violeta Macramê - referência geral do projeto
 
-> Documento canônico para humanos e agentes. Última curadoria: 01/09/2026.
+> Documento canônico para humanos e agentes. Última curadoria do harness: 24/11/2026.
 > Leia primeiro as seções ligadas à tarefa; consulte o restante apenas quando necessário.
 
 ## 1. Propósito e estado do projeto
@@ -403,6 +403,8 @@ Ao delegar uma tarefa aos modelos, forneça:
 - validação exigida.
 
 Não repita a mesma regra em várias seções. Prefira instruções diretas, estrutura estável e evidência de validação.
+
+**Harness de design (24/11/2026).** Em pedidos de direção gráfica, UI ou UX com referências ou linguagem informal, siga a [política harness-RSI](docs/harness-design.md). Use os contextos PRODUCT.md e DESIGN.md. A política registra as versões, fontes e limites de Impeccable e REA, o formato do briefing e o ciclo de revisão. O Gemini acessa o mesmo roteiro por este arquivo.
 
 ### Auditoria de documentação - 13/08/2026
 

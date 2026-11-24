@@ -1,5 +1,7 @@
 # Luz Violeta (Site)
 
+Para transformar uma ideia ou um site de referência em um briefing de design, consulte o [harness de design](docs/harness-design.md). As decisões do projeto e as instruções dos agentes estão em [AGENTS.md](AGENTS.md).
+
 This is the front end of the Luz Violeta website.
 
 Technologies used: {
