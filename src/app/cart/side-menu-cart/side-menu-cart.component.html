@@ -1,0 +1,34 @@
+<section id="cart">
+ 	<div class="cart-header">
+ 		<h2>Carrinho de Compras</h2>
+ 	</div>
+
+ 	<div class="cart-content">
+ 		@if (this.productsInCart.length > 0) {
+ 			<ul class="cart-items">
+ 				@for (product of this.productsInCart; track product._id) {
+ 					<li class="cart-item">
+ 						<div class="item-image">
+ 							<img src="@product.image" alt="@product.name" />
+ 						</div>
+ 						<div class="item-details">
+ 							<h3>@product.name</h3>
+ 							<p>Preço: R$ @product.price.toFixed(2)</p>
+ 							<p>Quantidade: @product.quantity</p>
+ 						</div>
+ 					</li>
+ 				}
+ 			</ul>
+
+ 			<div class="cart-total">
+ 				<p>Total: R$ {{ this.finalValue.toFixed(2) }}</p>
+ 			</div>
+ 		} @else {
+ 			<section id="empty-cart">
+ 				<div class="empty-cart-message">
+ 					<span>Seu carrinho está vazio</span>
+ 				</div>
+ 			</section>
+ 		}
+ 	</div>
+ </section>

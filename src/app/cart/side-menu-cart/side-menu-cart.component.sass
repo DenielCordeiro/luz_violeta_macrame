@@ -1,0 +1,15 @@
+@use '../../../assets/sass/colors'
+@use '../../../assets/sass/display'
+
+#cart
+    display: inline
+    position: fixed
+    top: 0px
+    right: 0px
+    width: 0vw
+    height: 100dvh
+    background-color: colors.$red
+    transition: all 0.3s ease-in-out
+
+    @include display.mobile
+        display: none
