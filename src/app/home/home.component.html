@@ -1,11 +1,14 @@
 <section id="top" class="hero" aria-labelledby="home-title">
-    <img class="hero-image" src="assets/images/home/hero.webp" alt="Inspiração de sala acolhedora com painel de macramê, plantas e luz natural" width="1536" height="1024" fetchpriority="high">
+    <div class="hero-media">
+        <img class="hero-image" src="assets/images/home/hero.webp" alt="Imagem ilustrativa de um painel de macramê em luz natural" width="1536" height="1024" fetchpriority="high">
+    </div>
     <div class="hero-content">
-        <p class="eyebrow">Feito à mão. Sentido em casa.</p>
-        <h1 id="home-title">A arte de<br>habitar com calma.</h1>
+        <h1 id="home-title">A arte de habitar com calma.</h1>
         <p>Entre fios, nós e natureza, nascem peças que levam acolhimento e significado para o seu lar.</p>
-        <a mat-flat-button class="primary-link" routerLink="/products">Explorar peças <mat-icon class="material-symbols-outlined" iconPositionEnd>arrow_forward</mat-icon></a>
-        <a class="text-link secondary-link" routerLink="/home" fragment="atelier">Conheça o ateliê</a>
+        <div class="hero-actions">
+            <a mat-flat-button class="primary-link" routerLink="/products">Explorar peças <mat-icon class="material-symbols-outlined" iconPositionEnd>arrow_forward</mat-icon></a>
+            <a class="text-link" routerLink="/home" fragment="atelier">Conheça o ateliê</a>
+        </div>
     </div>
 </section>
 
