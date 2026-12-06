@@ -13,8 +13,46 @@ export interface IBanner {
     };
 }
 
-export interface Home {
+export interface HomeContents {
     _id?: string;
-    banners?: Array<IBanner>;
-    featuredProducts?: Array<Product>;
+    content1?: {
+        title?: string;
+        subtitle?: string;
+        description?: string;
+        buttonText?: string;
+        image?: IBanner;
+    },
+    content2?: {
+        title?: string;
+        subtitle?: string;
+        description?: string;
+        buttonText?: string;
+        image1?: IBanner;
+        description1?: string;
+        image2?: IBanner;   
+        description2?: string;
+        image3?: IBanner;
+        description3?: string;
+    },
+    content3?: {
+        image?: IBanner;
+        title?: string;
+        subtitle?: string;
+        description?: string;
+        buttonText?: string;
+    },
+    content4?: {
+        title?: string;
+        subtitle?: string;
+        description?: string;
+        buttonText?: string;
+        image1?: IBanner;
+        description1?: string;
+        image2?: IBanner;   
+        description2?: string;
+        image3?: IBanner;
+        description3?: string;
+        image4?: IBanner;
+        description4?: string;
+    },
 }
