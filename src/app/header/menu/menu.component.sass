@@ -61,22 +61,18 @@
 		transform: rotate(-45deg)
 
 .side-menu
-	position: fixed
-	top: 0
-	bottom: 0
-	left: 0
+	top: 0px
+	width: 0px
+	bottom: 0px
+	left: 0px
+	padding-top: 60px
 	z-index: 10
+	transition: width 800ms ease
+	position: fixed
 	display: flex
 	justify-content: center
 	box-sizing: border-box
-	width: 0
-	padding-top: 60px
-	overflow-x: hidden
-	overflow-y: auto
-	visibility: hidden
-	pointer-events: none
 	background-color: colors.$white
-	transition: width 800ms ease, visibility 0s linear 800ms
 
 .menu-open
 	width: 260px

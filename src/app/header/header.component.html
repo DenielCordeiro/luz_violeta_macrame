@@ -18,7 +18,9 @@
         </div>
 
         <div class="cart">
-            <mat-icon class="material-symbols-outlined" routerLink="/cart">shopping_cart</mat-icon>
+            <!-- <mat-icon class="material-symbols-outlined" routerLink="/cart">shopping_cart</mat-icon> -->
+            <mat-icon class="material-symbols-outlined" (click)="this.openCart()">shopping_cart</mat-icon>
+
 
             @if (this.productsQuantity != 0) {
                 <div class="productsQuantity">
@@ -29,7 +31,19 @@
     </div>
 </section>
 
-<div class="header-mobile">
+<aside id="side-menu" class="side-menu" [ngClass]="{ 'asside-open': this.assideCart() == true }">
+    <h1>Carrinho</h1>
+
+    <div class="iten-cart">
+        
+    </div>
+
+    <div class="buttons-cart">
+
+    </div>
+</aside>
+
+<section id="header-mobile">
     <div class="menu">
         <app-menu></app-menu>
     </div>
@@ -47,4 +61,4 @@
             </div>
         }
     </div>
-</div>
+</section>

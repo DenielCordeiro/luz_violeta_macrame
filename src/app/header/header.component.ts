@@ -1,4 +1,4 @@
-import { Component, OnInit, TemplateRef, ViewChild, ViewContainerRef } from '@angular/core';
+import { Component, OnInit, Signal, signal, WritableSignal, TemplateRef, ViewChild, ViewContainerRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
 
@@ -32,21 +32,26 @@ export class HeaderComponent implements OnInit {
 	@ViewChild('container', { read: ViewContainerRef }) container!: ViewContainerRef; // Captura o local para inserir o template
 	@ViewChild('loginTemplate') loginTemplate!: TemplateRef<any>; // Captura o template em si
 
-	cart: Product[] = [];
-	profile: User = {};
-	productsQuantity: number = 0;
+	private _assideCart: WritableSignal<boolean> = signal(false);
+	public assideCart: Signal<boolean> = this._assideCart.asReadonly();
+
+	public cart: Product[] = [];
+	
+	public profile: User = {};
+	
+	public productsQuantity: number = 0;
 
 	constructor(
 		public cartService: CartService,
 		public dialog: MatDialog,
-	) { }
+	) {}
 
 	ngOnInit(): void {
 		this.gettingProductsInCart();		
 		this.gettingProfile();
 	}
 
-	gettingProductsInCart(): void {
+	private  gettingProductsInCart(): void {
 		this.cartService.productsInCart.subscribe(() => {
 			const cart = localStorage.getItem('cart');
 			const productsIncart = JSON.parse(cart || '[]');
@@ -55,8 +60,12 @@ export class HeaderComponent implements OnInit {
 		});		
 	}
 
-	gettingProfile(): void {
+	private gettingProfile(): void {
 		const profile = localStorage.getItem('profile');
 		this.profile = JSON.parse(profile || '{}');
+	}
+
+	public openCart(): void {
+		this._assideCart.set(!this._assideCart());
 	}
 }
