@@ -26,8 +26,5 @@ export class HomeComponent {
 			.then((result: HomeContents) => {
 				this.contents = result;
 			})
-			.catch((error: any) => {
-				console.error('Error fetching home data:', error);
-			});
 	}
 }

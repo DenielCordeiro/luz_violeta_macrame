@@ -12,6 +12,7 @@ import { CartService } from '../services/cart/cart.service';
 
 import { MenuComponent } from './menu/menu.component';
 import { LoginComponent } from './login/login.component';
+import { SideMenuCartComponent } from '../cart/side-menu-cart/side-menu-cart.component';
 
 @Component({
 	selector: 'app-header',
@@ -23,6 +24,7 @@ import { LoginComponent } from './login/login.component';
 		RouterModule,
 		MenuComponent,
 		LoginComponent,
+		SideMenuCartComponent
 	],
 	templateUrl: './header.component.html',
 	styleUrls: ['./header.component.sass'],

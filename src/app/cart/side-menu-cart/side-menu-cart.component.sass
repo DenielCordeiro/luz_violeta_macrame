@@ -1,15 +1,27 @@
 @use '../../../assets/sass/colors'
-@use '../../../assets/sass/display'
+
+:host
+    display: block
+    width: 100%
+    height: 100%
 
 #cart
-    display: inline
-    position: fixed
-    top: 0px
-    right: 0px
-    width: 0vw
-    height: 100dvh
-    background-color: colors.$red
-    transition: all 0.3s ease-in-out
+    display: flex
+    box-sizing: border-box
+    flex-direction: column
+    width: 100%
+    height: 100%
+    padding: 1.5rem
+    background-color: colors.$white
 
-    @include display.mobile
-        display: none
+.cart-content
+    display: flex
+    flex: 1
+    flex-direction: column
+
+#empty-cart
+    display: grid
+    flex: 1
+    min-height: 100%
+    place-items: center
+    text-align: center

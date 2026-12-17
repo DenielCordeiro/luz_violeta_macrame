@@ -7,72 +7,72 @@
 	height: 100dvh
 	padding-top: 10vh
 
-.title
-	text-align: start
-	font-size: 2rem
-	margin: 0 0 4vh 8vw
+	.title
+		text-align: start
+		font-size: 2rem
+		margin: 0 0 4vh 8vw
 
-.cart-content
-	display: flex
-	justify-content: space-around
-	width: 100%
+	.cart-content
+		display: flex
+		justify-content: space-around
+		width: 100%
 
-.products, .product
-	display: flex
-	justify-content: space-around
-	width: 40vw
-	height: 19vh
-	border-radius: 4px
-	padding: 2vh 0
-	margin-bottom: 2vh
-	border: 2px solid colors.$black-transparent
+	.products, .product
+		display: flex
+		justify-content: space-around
+		width: 40vw
+		height: 19vh
+		border-radius: 4px
+		padding: 2vh 0
+		margin-bottom: 2vh
+		border: 2px solid colors.$black-transparent
 
-.product-info
-	flex: 1
-	min-width: 0
+	.product-info
+		flex: 1
+		min-width: 0
 
-.product img
-	width: 110px
-	height: 140px
-	border-radius: 4px
+	.product img
+		width: 110px
+		height: 140px
+		border-radius: 4px
 
-.button-remove-from-cart
-	color: colors.$black
-	height: auto
+	.button-remove-from-cart
+		color: colors.$black
+		height: auto
 
-.button-remove-from-cart:hover
-	color: colors.$black
-	background: colors.$light-red
-
-.sale
-	background-color: colors.$white
-	border: 2px solid colors.$black-transparent
-	width: 28vw
-	height: 30vh
-	border-radius: 5px
-	padding: 2vh 2vw
-
-.clear-cart
-	color: colors.$black
-
-	&:hover
+	.button-remove-from-cart:hover
 		color: colors.$black
 		background: colors.$light-red
-		border-color: colors.$red
 
-.buttons-container
-	display: flex
-	justify-content: space-between
-	margin-top: 16vh
+	.sale
+		background-color: colors.$white
+		border: 2px solid colors.$black-transparent
+		width: 28vw
+		height: 30vh
+		border-radius: 5px
+		padding: 2vh 2vw
 
-.buy-products
-	color: colors.$green-light
-	border: 1px solid colors.$green-light
-	background: colors.$white
+	.clear-cart
+		color: colors.$black
 
-	&:hover
-		color: colors.$green
-		border-color: colors.$green
+		&:hover
+			color: colors.$black
+			background: colors.$light-red
+			border-color: colors.$red
+
+	.buttons-container
+		display: flex
+		justify-content: space-between
+		margin-top: 16vh
+
+	.buy-products
+		color: colors.$green-light
+		border: 1px solid colors.$green-light
+		background: colors.$white
+
+		&:hover
+			color: colors.$green
+			border-color: colors.$green
 
 @include display.hd
 	.products, .product

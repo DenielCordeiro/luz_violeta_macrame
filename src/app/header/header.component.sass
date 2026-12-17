@@ -57,18 +57,19 @@
     .cart
         cursor: pointer
 
-aside
+#side-menu
     position: fixed
     top: 10dvh
     right: 0px
     width: 0px
-    height: 10dvh
+    height: 90dvh
     z-index: 1000
-    transition: width 800ms ease
+    overflow: hidden
+    transition: width 300ms ease
     box-shadow: 1px 1px 0 0 colors.$pourple-gray
     background-color: colors.$gray-light
 
-.asside-open
+#side-menu.asside-open
     width: 45dvw
 
 #header-mobile

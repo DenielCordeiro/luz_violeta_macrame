@@ -9,12 +9,11 @@
  				@for (product of this.productsInCart; track product._id) {
  					<li class="cart-item">
  						<div class="item-image">
- 							<img src="@product.image" alt="@product.name" />
+ 							<img [src]="product.file?.url" [alt]="product.name || 'Produto'" />
  						</div>
  						<div class="item-details">
- 							<h3>@product.name</h3>
- 							<p>Preço: R$ @product.price.toFixed(2)</p>
- 							<p>Quantidade: @product.quantity</p>
+ 							<h3>{{ product.name }}</h3>
+ 							<p>Preço: R$ {{ (product.price || 0).toFixed(2) }}</p>
  						</div>
  					</li>
  				}
