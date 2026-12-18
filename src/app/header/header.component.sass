@@ -1,83 +1,70 @@
 @use '../../assets/sass/colors'
 @use '../../assets/sass/display'
 
-header
-    position: fixed
-    display: flex
-    justify-content: space-around
-    background-color: colors.$white
-    z-index: 20
-    width: 100%
-    height: 60px
-    box-shadow: 0px 0px 1.5px 1.5px colors.$pourple-light
+#header-desktop
+    display: inline
 
-    .menu, .title, .cart
-        padding-top: 2.2vh
+    @include display.hd
+        display: inline
 
-        @include display.mobile
-            padding-top: 2.5vh
+    @include display.mobile
+        display: none
 
-    .title
-        margin-left: -1vw
+    .header-content
+        position: fixed
+        top: 0px
+        width: 100%
+        height: 10dvh
+        z-index: 1000
+        display: flex
+        align-items: center
+        justify-content: center
+        background-color: colors.$gray-light
 
-    .cart
-        color: colors.$black
+    .login
         cursor: pointer
-        font-size: 30px
 
-        @include display.hd
-            font-size: 25px
+    .pages
+        display: flex
+        align-items: center
+        gap: 20px
 
-        &:hover
-            color: colors.$pourple
-
-        i
-            position: absolute
-            top: 1vh
-
-        .productsQuantity
-            position: absolute
-            top: 0.2vh
-            right: 14vw
+        div
+            margin-right: 7vw
 
         span
+            text-decoration: none
+            cursor: pointer
             font-size: 16px
-            font-weight: 600
-            color: colors.$red
+            font-weight: 500
+            transition: color 0.3s ease
 
-#login
-    position: fixed
-    display: flex
-    justify-content: right
-    top: 90px
-    right: 80px
-    width: 100vw
-
-.login-box
-    display: flex
-    justify-content: center
-    align-items: center
-    background-color: colors.$yellow
-    width: 350px
-    height: 40px
-    border-radius: 8px
-    padding: 1vh 1vw
-
-    .icon-warning
-        font-size: 16px
-        margin-right: 0.3vw
-
-    .text-template
-        font-size: 16px
-        font-weight: 500
-        margin-right: 2vw
-
-    .login-button
-        margin-right: 2vw
-
-    .icon-close
+            &:hover
+                color: colors.$pourple
+    
+    .cart
         cursor: pointer
-        color: colors.$black
 
-        &:hover
-            color: colors.$red
+#side-menu
+    position: fixed
+    top: 10dvh
+    right: 0px
+    width: 0px
+    height: 90dvh
+    z-index: 1000
+    overflow: hidden
+    transition: width 300ms ease
+    box-shadow: 1px 1px 0 0 colors.$pourple-gray
+    background-color: colors.$gray-light
+
+#side-menu.asside-open
+    width: 45dvw
+
+#header-mobile
+    display: none
+
+    @include display.hd
+        display: none
+
+    @include display.mobile
+        display: inline

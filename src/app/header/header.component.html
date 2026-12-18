@@ -1,7 +1,44 @@
-<app-menu></app-menu>
+<section id="header-desktop">
+    <div class="header-content">       
+        <div class="pages">
+            <div class="login">
+                <app-login></app-login>
+            </div>
+            <div class="home" routerLink="/home">
+                <span>Início</span>
+            </div>
 
-<header>
-    <div class="menu"></div>
+            <div class="products" routerLink="/products">
+                <span>Produtos</span>
+            </div>
+
+            <div class="about" routerLink="/about">
+                <span>Sobre</span>
+            </div>
+        </div>
+
+        <div class="cart">
+            <!-- <mat-icon class="material-symbols-outlined" routerLink="/cart">shopping_cart</mat-icon> -->
+            <mat-icon class="material-symbols-outlined" (click)="this.openCart()">shopping_cart</mat-icon>
+
+
+            @if (this.productsQuantity != 0) {
+                <div class="productsQuantity">
+                    <span>{{ this.productsQuantity }}</span>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<aside id="side-menu" class="side-menu" [ngClass]="{ 'asside-open': this.assideCart() == true }">
+    <app-side-menu-cart></app-side-menu-cart>
+</aside>
+
+<section id="header-mobile">
+    <div class="menu">
+        <app-menu></app-menu>
+    </div>
 
     <div class="title">
         <span>LV</span>
@@ -16,4 +53,4 @@
             </div>
         }
     </div>
-</header>
+</section>
