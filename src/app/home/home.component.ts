@@ -30,6 +30,4 @@ export class HomeComponent implements OnInit {
 	}
 
 	public openUpateDialog(): void {}
-
-	public openDeleteDialog(): void {}
 }

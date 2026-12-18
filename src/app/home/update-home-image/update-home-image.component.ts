@@ -77,7 +77,7 @@ export class UpdateHomeImageComponent implements OnInit {
         return formData;
     }
 
-    public updatingImage(): void {
+    public updatingHomeData(): void {
         const formData = this.buildFormData();
 
         if (this.updateData._id !== undefined) {

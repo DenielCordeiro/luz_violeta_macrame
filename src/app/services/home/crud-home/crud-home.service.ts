@@ -42,11 +42,4 @@ export abstract class CrudHomeService<T extends BaseCrud> {
 				return result as T as HomeContents;
 			});
 	}
-
-	public async deleteHomeData(home_id: string): Promise<HomeContents> {
-		return await lastValueFrom(this.http.delete<HomeContents>(`${this.route}/${home_id}`))
-			.then(result => {
-				return result as T as HomeContents;
-			});
-	}
 }
