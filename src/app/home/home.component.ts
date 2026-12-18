@@ -28,4 +28,8 @@ export class HomeComponent implements OnInit {
 			console.error('Erro ao carregar dados da Home:', error);
 		}
 	}
+
+	public openUpateDialog(): void {}
+
+	public openDeleteDialog(): void {}
 }

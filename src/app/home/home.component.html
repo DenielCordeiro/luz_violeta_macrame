@@ -1,5 +1,12 @@
 <section class="hero" aria-labelledby="home-title">
-    <img class="hero-image" src="assets/images/home/hero.webp" alt="Inspiração de sala acolhedora com painel de macramê, plantas e luz natural" width="1536" height="1024" fetchpriority="high">
+    <img
+        class="hero-image"
+        [src]="contents.content1?.image?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-hero/1536/1024'"
+        [alt]="contents.content1?.image?.altText ?? 'Imagem ilustrativa da coleção Luz Violeta'"
+        width="1536"
+        height="1024"
+        fetchpriority="high"
+    >
    
     <div class="hero-content">
         <p class="eyebrow">
@@ -48,8 +55,8 @@
 
         <figure class="gallery-main">
             <img
-                [src]="contents.content2?.image1?.file?.url ?? 'assets/images/home/hero.webp'"
-                [alt]="contents.content2?.image1?.altText ?? 'Painel artesanal em uma composição de tons naturais'"
+                [src]="contents.content2?.image1?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-gallery1/1536/1024'"
+                [alt]="contents.content2?.image1?.altText ?? 'Imagem ilustrativa de decoração artesanal'"
                 width="1536"
                 height="1024"
                 loading="lazy"
@@ -67,8 +74,8 @@
 
         <figure>
             <img
-                [src]="contents.content2?.image2?.file?.url ?? 'assets/images/home/plant.webp'"
-                [alt]="contents.content2?.image2?.altText ?? 'Suporte de macramê envolvendo um vaso com folhagens'"
+                [src]="contents.content2?.image2?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-gallery2/1536/1024'"
+                [alt]="contents.content2?.image2?.altText ?? 'Imagem ilustrativa de inspiração natural'"
                 width="1536"
                 height="1024"
                 loading="lazy"
@@ -85,8 +92,8 @@
 
         <figure>
             <img
-                [src]="contents.content2?.image3?.file?.url ?? 'assets/images/home/materials.webp'"
-                [alt]="contents.content2?.image3?.altText ?? 'Tramas de algodão e xícara sobre uma mesa de madeira'"
+                [src]="contents.content2?.image3?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-gallery3/1536/1024'"
+                [alt]="contents.content2?.image3?.altText ?? 'Imagem ilustrativa de materiais artesanais'"
                 width="1536"
                 height="1024"
                 loading="lazy"
@@ -110,8 +117,8 @@
     <div class="atelier-layout section-wrap">
 
         <img
-            [src]="contents.content3?.image?.file?.url ?? 'assets/images/home/studio.webp'"
-            [alt]="contents.content3?.image?.altText ?? 'Composição ilustrativa de um ateliê de macramê'"
+            [src]="contents.content3?.image?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-atelier/1024/1536'"
+            [alt]="contents.content3?.image?.altText ?? 'Imagem ilustrativa de um ateliê artesanal'"
             width="1024"
             height="1536"
             loading="lazy"
@@ -170,8 +177,8 @@
         <article class="photo-tile materials">
 
             <img
-                [src]="contents.content4?.image1?.file?.url ?? 'assets/images/home/materials.webp'"
-                [alt]="contents.content4?.image1?.altText ?? 'Detalhes de fios e tramas de algodão'"
+                [src]="contents.content4?.image1?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-process1/1536/1024'"
+                [alt]="contents.content4?.image1?.altText ?? 'Imagem ilustrativa do processo artesanal'"
                 width="1536"
                 height="1024"
                 loading="lazy"
@@ -214,13 +221,13 @@
 
         <article class="photo-tile final-piece">
 
-            <img
-                [src]="contents.content4?.image4?.file?.url ?? 'assets/images/home/studio.webp'"
-                [alt]="contents.content4?.image4?.altText ?? 'Detalhe de um painel de macramê com nós e franjas naturais'"
-                width="1024"
-                height="1536"
-                loading="lazy"
-            >
+        <img
+            [src]="contents.content4?.image4?.file?.url ?? 'https://picsum.photos/seed/luzvioleta-process4/1024/1536'"
+            [alt]="contents.content4?.image4?.altText ?? 'Imagem ilustrativa de uma peça artesanal finalizada'"
+            width="1024"
+            height="1536"
+            loading="lazy"
+        >
 
             <div>
                 <h3>Do ateliê para o seu lar</h3>
