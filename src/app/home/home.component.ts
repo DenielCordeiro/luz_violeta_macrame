@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
 
@@ -13,18 +13,19 @@ import { HomeContents } from '../interfaces/home.interface';
 	templateUrl: './home.component.html',
 	styleUrls: ['./home.component.sass'],
 })
-export class HomeComponent {
+export class HomeComponent implements OnInit {
 	public contents: HomeContents = {};
 	private homeService: HomeService = inject(HomeService);
 
-	constructor() {
+	public ngOnInit(): void {
 		this.gettingDataContents();
 	}
 
-	public gettingDataContents(): void {
-		this.homeService.getHomeData()
-			.then((result: HomeContents) => {
-				this.contents = result;
-			})
+	private async gettingDataContents(): Promise<void> {
+		try {
+			this.contents = await this.homeService.getHomeData();
+		} catch (error) {
+			console.error('Erro ao carregar dados da Home:', error);
+		}
 	}
 }
